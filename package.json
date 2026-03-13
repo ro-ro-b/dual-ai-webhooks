@@ -1,0 +1,29 @@
+{
+  "name": "dual-ai-webhooks",
+  "version": "1.0.0",
+  "description": "AI-powered webhook automation server for the DUAL platform",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "dual",
+    "webhook",
+    "automation",
+    "ai",
+    "claude"
+  ],
+  "author": "DUAL Network",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@anthropic-ai/sdk": "^0.24.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {}
+}
